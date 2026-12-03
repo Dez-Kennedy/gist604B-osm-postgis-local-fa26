@@ -1,6 +1,29 @@
-# GIST 604B – OSM & PostGIS
+# Open Street Map (OSM) & PostGIS Spatial Analysis  
 
-Repository for working with OSM spatial data using PostgreSQL and PostGIS.
+**Student:** Dez Kennedy  
+**Course:** GIST 604B – Open Source GIS  
+**Module:** Module 5 – OSM & PostGIS Spatial Analysis  
+**University of Arizona** 
+
+# Project Description
+Repository for working with OSM spatial data using PostgreSQL and PostGIS. This repository is used to set up an OSM PostGIS workflow, explore provided SQL queries, run spatial analysis in notebooks, and  adapt the workflow to a new area of interest by creating your own queries and visualizations. It focuses on accurate spatial measurements using the PostGIS geography type, as well as spatial joins, clipping, aggregation, and density calculations across multiple datasets. 
+
+# Tools & Technologies
+- OpenStreetMap
+- Jupyter Notebook
+- Docker
+   
+# What I did
+- Worked with OSM-derived spatial layers in a PostGIS workflow
+- Used the PostGIS geography type for accurate spatial measurements
+- Wrote and interpreted multi-table spatial SQL queries using joins, aggregations, and Common Table Expressions (CTEs)
+- Ran SQL queries from Python notebooks and visualize results using GeoPandas
+- Adapted an existing OSM PostGIS workflow to a new area of interest (Nebraska)
+
+## How to View / Run
+- sql/nebraska and sql/arizona folder contains sql scripts
+- Data is downloaded and prepared inside the Codespace environment and is not stored in this repository.
+- The database runs in a separate PostGIS container using Docker.
 
 ## Repository Structure
 
@@ -24,10 +47,3 @@ Repository for working with OSM spatial data using PostgreSQL and PostGIS.
     ├── pyproject.toml
     ├── uv.lock
     └── README.md
-
-## Notes
-
-- Notebooks are for exploration and learning.
-- sql/arizona folder contains sql scripts discussed in the lectures.
-- Data is downloaded and prepared inside the Codespace environment and is not stored in this repository.
-- The database runs in a separate PostGIS container using Docker.
