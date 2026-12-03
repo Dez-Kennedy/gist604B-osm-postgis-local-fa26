@@ -11,7 +11,7 @@ Repository for working with OSM spatial data using PostgreSQL and PostGIS. This 
 # Tools & Technologies
 - OpenStreetMap
 - Jupyter Notebook
-- Docker
+- Docker Compose
    
 # What I did
 - Worked with OSM-derived spatial layers in a PostGIS workflow
@@ -21,7 +21,7 @@ Repository for working with OSM spatial data using PostgreSQL and PostGIS. This 
 - Adapted an existing OSM PostGIS workflow to a new area of interest (Nebraska)
 
 ## How to View / Run
-- sql/nebraska and sql/arizona folder contains sql scripts
+- sql/arizona and sql/nebraska folders contains sql scripts
 - Data is downloaded and prepared inside the Codespace environment and is not stored in this repository.
 - The database runs in a separate PostGIS container using Docker.
 
@@ -42,6 +42,11 @@ Repository for working with OSM spatial data using PostgreSQL and PostGIS. This 
     │       ├── 03_osm_restaurants_near_streets.sql
     │       ├── 04_osm_railway_density_by_county.sql
     │       └── 05_osm_county_amenity_synthesis.sql
+    ├── sql/
+    |   └── nebraska/
+    |       ├── 01_osm_hotel_distribution.sql
+    |       ├── 02_osm_park_area_by_county.sql
+    |       └── 03_osm_hotels_near_streets.sql
     ├── src/
     │   └── setup_osm_postgis.py
     ├── pyproject.toml
