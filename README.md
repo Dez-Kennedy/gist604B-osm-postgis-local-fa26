@@ -2,11 +2,11 @@
 
 **Student:** Dez Kennedy  
 **Course:** GIST 604B – Open Source GIS  
-**Module:** Module 5 – OSM & PostGIS Spatial Analysis  
+**Module 5:** OSM & PostGIS Spatial Analysis  
 **University of Arizona** 
 
 # Project Description
-Repository for working with OSM spatial data using PostgreSQL and PostGIS. This repository is used to set up an OSM PostGIS workflow, explore provided SQL queries, run spatial analysis in notebooks, and  adapt the workflow to a new area of interest by creating your own queries and visualizations. It focuses on accurate spatial measurements using the PostGIS geography type, as well as spatial joins, clipping, aggregation, and density calculations across multiple datasets. 
+This project demonstrates working with OSM spatial data using PostgreSQL and PostGIS. It is used to set up an OSM PostGIS workflow, explore provided SQL queries, run spatial analysis in notebooks, and adapt the workflow to a new area of interest by creating different queries and visualizations. It focuses on accurate spatial measurements using the PostGIS geography type, as well as spatial joins, clipping, aggregation, and density calculations across multiple datasets. 
 
 # Tools & Technologies
 - OpenStreetMap
