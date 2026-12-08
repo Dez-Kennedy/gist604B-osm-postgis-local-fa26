@@ -21,7 +21,7 @@ This project demonstrates working with OSM spatial data using PostgreSQL and Pos
 - Adapted an existing OSM PostGIS workflow to a new area of interest (Nebraska)
 
 ## How to View / Run
-- sql/arizona and sql/nebraska folders contains sql scripts
+- `sql/arizona` and `sql/nebraska` both contain the sql scripts for this project
 - Data is downloaded and prepared inside the Codespace environment and is not stored in this repository.
 - The database runs in a separate PostGIS container using Docker.
 
